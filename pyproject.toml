@@ -10,7 +10,7 @@ classifiers = [
   "Typing :: Typed",
 ]
 dependencies = [
-  "fastapi>=0.163.1,<0.164",
+  "fastapi>=0.163.1,<0.166",
   "mcp>=2.3.0,<3",
   "pydantic>=2.14.3,<3",
   "pydantic-settings>=2.16.3,<3",
