@@ -30,9 +30,9 @@
     "@cspell/dict-it-it": "3.1.7",
     "@playwright/test": "1.65.1",
     "@types/node": "26.6.6",
-    "cspell": "10.5.1",
+    "cspell": "10.5.2",
     "oxlint": "1.94.0",
-    "oxlint-tsgolint": "7.0.2007",
+    "oxlint-tsgolint": "7.0.2008",
     "typescript": "7.0.2"
   }
 }
